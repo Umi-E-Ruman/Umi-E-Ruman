@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Umi-E-Ruman
 
-### CS Student @ UET Lahore '29 | C++ Developer | Aspiring Security & DevRel Engineer | C++ Course Instructor
+### CS Student @ UET Lahore '29 | C++ Developer | Aspiring Security Advocate | C++ Course Instructor
 
 ---
 
@@ -11,7 +11,7 @@
 - 🚀 **Lead Ambassador** @ JobSkillShare x UET Lahore (Cohort 2) — building my team from scratch
 - 🤝 **Trainer Partner** @ JobSkillShare — 90K+ community partnership
 - 🎥 **Content Creator** — talking to people, telling stories, helping them grow
-- 🔐 **Documenting my journey** towards Security & DevRel
+- 🔐 **Documenting my journey** towards becoming a Security Advocate
 
 ---
 
@@ -50,7 +50,7 @@
 
 ## 🎯 My Goals
 
-- 🔐 Transition into **Security & DevRel**
+- 🔐 Become a **Security Advocate** — securing systems & empowering developers
 - 🌍 Contribute to **open source** — preparing for **GSoC 2027**
 - 📚 Keep learning, keep teaching, keep building
 
