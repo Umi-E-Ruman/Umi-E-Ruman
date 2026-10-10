@@ -1,19 +1,76 @@
 # 👋 Hi, I'm Umi-E-Ruman
 
-## Who I am
-CS student @ UET | 3rd semester
+### CS Student @ UET Lahore '29 | C++ Developer | Aspiring Security & DevRel Engineer | C++ Course Instructor
 
-## What I'm currently working on
-- Data Structures & Algorithms (daily practice)
-- Building my GitHub consistency streak
-- Real World Projects
+---
 
-## Tools I use
-C++ | Git | GitHub | VS Code | Kotlin (learning)
+## 🎓 Who I Am
 
-## How to reach me
-[LinkedIn](https://www.linkedin.com/in/umi-e-ruman)
+- 🎓 **Computer Science Student** @ UET Lahore (Class of '29) — currently in **4th Semester**
+- 👨‍🏫 **PF Teaching Assistant** — this is where I found my passion for teaching
+- 🚀 **Lead Ambassador** @ JobSkillShare x UET Lahore (Cohort 2) — building my team from scratch
+- 🤝 **Trainer Partner** @ JobSkillShare — 90K+ community partnership
+- 🎥 **Content Creator** — talking to people, telling stories, helping them grow
+- 🔐 **Documenting my journey** towards Security & DevRel
 
+---
 
+## 💼 What I'm Currently Working On
 
-📌 *One commit a day keeps the rust away.*
+| Area | Status |
+|------|--------|
+| Completing my C++ Course Repository | 🟡 In progress |
+| Cybersecurity Fundamentals | 🔜 Starting soon |
+| GSoC 2027 Preparation | 🔜 Planning phase |
+| Kotlin | 🟡 Learning |
+
+---
+
+## 🏆 Highlights
+
+- ✅ **Completed a full C++ course for absolute beginners** — Alhamdulillah
+  - 📤 Getting published on **Udemy** soon
+  - 🎓 Being explored for **university integration**
+- 🧮 **150+ problems solved** in C++ — focused on core programming, logic building, and simplifying complex topics
+- 👥 Built a team from scratch as **Lead Ambassador** @ JSS x UET Lahore Cohort 2
+- 💚 As a **PF Teaching Assistant**, I wasn't getting paid for those extra hours — but I never wanted that time to end. That's when I realized: **teaching is who I am.**
+
+---
+
+## 🛠️ Tools I Use
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+
+---
+
+## 🎯 My Goals
+
+- 🔐 Transition into **Security & DevRel**
+- 🌍 Contribute to **open source** — preparing for **GSoC 2027**
+- 📚 Keep learning, keep teaching, keep building
+
+---
+
+## 📊 GitHub Stats
+
+![Umi-E-Ruman's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Umi-E-Ruman&show_icons=true&theme=radical&hide_border=true)
+
+---
+
+## 🤝 How to Reach Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umi-e-ruman)
+
+📩 If you're learning **C++**, exploring **teaching**, or working in **security** — let's connect. I'm always happy to help, and always happy to learn & grow.
+
+---
+
+## 💬 A Line I Live By
+
+> **"One commit a day keeps the rust away."**
+
+⭐️ *Documenting my journey — one commit, one lesson, one story at a time.*
