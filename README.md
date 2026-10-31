@@ -58,7 +58,9 @@
 
 ## 📊 GitHub Stats
 
-![Umi-E-Ruman's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Umi-E-Ruman&show_icons=true&theme=radical&hide_border=true)
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Umi-E-Ruman&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Umi's GitHub Stats" />
+</div>
 
 ---
 
